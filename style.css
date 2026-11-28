@@ -107,11 +107,12 @@ textarea:focus-visible {
   color: rgb(255, 204, 153);
   font-size: 30px;
   display: inline-flex;
+  flex-direction: column;
   min-width: 80px;
   min-height: 42px;
   align-items: center;
   justify-content: center;
-  gap: 6px;
+  gap: 2px;
 }
 
 .links a span { font-size: 12px; }
