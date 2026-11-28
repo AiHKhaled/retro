@@ -10,21 +10,38 @@
   </head>
   <body>
     <main id="main-content">
-      <div id="site-header"></div>
+      <div id="site-header">
+        <div class="top"></div>
+        <div class="container">
+          <div class="gifContainer">
+            <h3 class="title">Portfolio</h3>
+            <img class="gif" src="snow.gif" alt="Animated snow over a quiet night landscape" />
+          </div>
+          <div class="header">
+            <nav class="links" aria-label="Primary navigation">
+              <a href="/" aria-label="Home"><img class="nav" src="home.png" alt="" /><span>Home</span></a>
+              <a href="projects.html" aria-label="Projects"><img class="nav" src="projects.gif" alt="" /><span>Projects</span></a>
+              <!-- Writing link hidden until the first post; uncomment to show it again.
+              <a href="blogs.html" aria-label="Blog"><img class="nav" src="blogs.gif" alt="" /><span>Writing</span></a>
+              -->
+            </nav>
+          </div>
+          <hr />
+        </div>
+      </div>
       <h1>Thank you</h1>
       <p class="intro">Your message has been sent. I’ll get back to you as soon as I can.</p>
-      <p class="intro"><a href="index.html">Back to the home page.</a></p>
-      <div id="site-footer"></div>
+      <p class="intro"><a href="/">Back to the home page.</a></p>
+      <div id="site-footer">
+        <hr />
+        <footer>
+          <h5>
+            &copy; <time datetime="2026">2026</time>
+            <span> AHKhaled. </span><br />
+            Created by <a href="about.html">Khaled</a>
+          </h5>
+        </footer>
+      </div>
     </main>
-    <script>
-      document.addEventListener('DOMContentLoaded', async () => {
-        const [header, footer] = await Promise.all([
-          fetch('header.html').then((response) => response.text()),
-          fetch('footer.html').then((response) => response.text()),
-        ])
-        document.getElementById('site-header').innerHTML = header
-        document.getElementById('site-footer').innerHTML = footer
-      })
-    </script>
   </body>
 </html>

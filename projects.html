@@ -30,7 +30,7 @@
 
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="en_US" />
-        <meta property="og:site_name" content="Khaled Ait Hammou — Portfolio" />
+        <meta property="og:site_name" content="Khaled Ait Hammou" />
         <meta
             property="og:title"
             content="Selected Projects — Khaled Ait Hammou"
@@ -76,7 +76,7 @@
                 "url": "https://portfolio.ahktec.com/projects.html",
                 "name": "Selected Projects — Khaled Ait Hammou",
                 "description": "Selected production frontend and full-stack work by Khaled Ait Hammou.",
-                "dateModified": "2026-09-05T00:00:00+01:00",
+                "dateModified": "2026-11-28T00:00:00+01:00",
                 "inLanguage": "en",
                 "author": {
                     "@type": "Person",
@@ -103,20 +103,17 @@
                         {
                             "@type": "ListItem",
                             "position": 3,
-                            "name": "IATF Contracts Platform",
-                            "url": "https://iatf-contracts.dz"
+                            "name": "IATF Contracts Platform"
                         },
                         {
                             "@type": "ListItem",
                             "position": 4,
-                            "name": "AAPI Investor Portal",
-                            "url": "https://invest.gov.dz/investor"
+                            "name": "AAPI Investor Portal"
                         },
                         {
                             "@type": "ListItem",
                             "position": 5,
-                            "name": "SwimAccess",
-                            "url": "https://swimaccess.digiticket.dz"
+                            "name": "SwimAccess"
                         },
                         {
                             "@type": "ListItem",
@@ -141,7 +138,25 @@
     <body>
         <a class="skip-link" href="#main-content">Skip to content</a>
         <div class="content" id="content">
-            <div id="site-header"></div>
+            <div id="site-header">
+                <div class="top"></div>
+                <div class="container">
+                    <div class="gifContainer">
+                        <h3 class="title">Portfolio</h3>
+                        <img class="gif" src="snow.gif" alt="Animated snow over a quiet night landscape" />
+                    </div>
+                    <div class="header">
+                        <nav class="links" aria-label="Primary navigation">
+                            <a href="/" aria-label="Home"><img class="nav" src="home.png" alt="" /><span>Home</span></a>
+                            <a href="projects.html" aria-label="Projects"><img class="nav" src="projects.gif" alt="" /><span>Projects</span></a>
+                            <!-- Writing link hidden until the first post; uncomment to show it again.
+                            <a href="blogs.html" aria-label="Blog"><img class="nav" src="blogs.gif" alt="" /><span>Writing</span></a>
+                            -->
+                        </nav>
+                    </div>
+                    <hr />
+                </div>
+            </div>
             <main id="main-content">
                 <h1>Selected Projects</h1>
                 <p class="projects-intro">
@@ -255,11 +270,9 @@
                                 frontend-backend contracts for exporter and
                                 institutional workflows.
                             </p>
-                            <a
-                                href="https://iatf-contracts.dz"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                >Learn more</a
+                            <span class="project-availability"
+                                >Selected case summary — public link
+                                unavailable</span
                             >
                         </div>
                         <div
@@ -300,11 +313,9 @@
                                 managed the complete frontend data flow and
                                 state.
                             </p>
-                            <a
-                                href="https://invest.gov.dz/investor"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                >Learn more</a
+                            <span class="project-availability"
+                                >Selected case summary — public link
+                                unavailable</span
                             >
                         </div>
                         <div
@@ -344,11 +355,9 @@
                                 and Redux booking flow for a stable production
                                 service used by more than 500 people daily.
                             </p>
-                            <a
-                                href="https://swimaccess.digiticket.dz"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                >Learn more</a
+                            <span class="project-availability"
+                                >Selected case summary — public link
+                                unavailable</span
                             >
                         </div>
                         <div
@@ -490,7 +499,7 @@
                     </li>
 
                     <li class="back">
-                        <a href="index.html" aria-label="Back to home">
+                        <a href="/" aria-label="Back to home">
                             <img
                                 src="back.gif"
                                 alt="back"
@@ -501,18 +510,16 @@
                     </li>
                 </ul>
             </main>
-            <div id="site-footer"></div>
+            <div id="site-footer">
+                <hr />
+                <footer>
+                    <h5>
+                        &copy; <time datetime="2026">2026</time>
+                        <span> AHKhaled. </span><br />
+                        Created by <a href="about.html">Khaled</a>
+                    </h5>
+                </footer>
+            </div>
         </div>
-
-        <script>
-            document.addEventListener("DOMContentLoaded", async () => {
-                const [header, footer] = await Promise.all([
-                    fetch("header.html").then((response) => response.text()),
-                    fetch("footer.html").then((response) => response.text()),
-                ])
-                document.getElementById("site-header").innerHTML = header
-                document.getElementById("site-footer").innerHTML = footer
-            })
-        </script>
     </body>
 </html>

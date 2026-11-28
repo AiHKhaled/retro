@@ -27,7 +27,7 @@
 
         <meta property="og:type" content="profile" />
         <meta property="og:locale" content="en_US" />
-        <meta property="og:site_name" content="Khaled Ait Hammou — Portfolio" />
+        <meta property="og:site_name" content="Khaled Ait Hammou" />
         <meta
             property="og:title"
             content="About Khaled Ait Hammou — Senior Frontend Engineer"
@@ -72,13 +72,27 @@
                 "url": "https://portfolio.ahktec.com/about.html",
                 "name": "About Khaled Ait Hammou",
                 "inLanguage": "en",
-                "dateModified": "2026-09-05T00:00:00+01:00",
+                "dateModified": "2026-11-28T00:00:00+01:00",
                 "mainEntity": {
                     "@type": "Person",
                     "@id": "https://portfolio.ahktec.com/#person",
                     "name": "Khaled Ait Hammou",
+                    "alternateName": [
+                        "Ait Hammou Khaled",
+                        "AHKhaled"
+                    ],
                     "url": "https://portfolio.ahktec.com/",
+                    "email": "mailto:aithammouk40@gmail.com",
                     "jobTitle": "Senior Frontend Engineer",
+                    "image": "https://portfolio.ahktec.com/social-card.png",
+                    "knowsAbout": [
+                        "React",
+                        "Next.js",
+                        "TypeScript",
+                        "SvelteKit",
+                        "Frontend Architecture",
+                        "API Architecture"
+                    ],
                     "sameAs": ["https://www.linkedin.com/in/aihk"]
                 }
             }
@@ -203,20 +217,20 @@
                 </div>
             </div>
 
-            <a class="back-link" href="index.html">
+            <a class="back-link" href="/">
                 <img src="back.gif" alt="Back to home" />
             </a>
         </main>
 
-        <div id="site-footer"></div>
-        <script>
-            fetch("footer.html")
-                .then((response) => response.text())
-                .then(
-                    (html) =>
-                        (document.getElementById("site-footer").innerHTML =
-                            html),
-                )
-        </script>
+        <div id="site-footer">
+            <hr />
+            <footer>
+                <h5>
+                    &copy; <time datetime="2026">2026</time>
+                    <span> AHKhaled. </span><br />
+                    Created by <a href="about.html">Khaled</a>
+                </h5>
+            </footer>
+        </div>
     </body>
 </html>

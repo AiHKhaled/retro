@@ -35,7 +35,7 @@
 
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="en_US" />
-        <meta property="og:site_name" content="Khaled Ait Hammou — Portfolio" />
+        <meta property="og:site_name" content="Khaled Ait Hammou" />
         <meta
             property="og:title"
             content="Khaled Ait Hammou — Senior Frontend Engineer"
@@ -78,24 +78,47 @@
                         "@type": "Person",
                         "@id": "https://portfolio.ahktec.com/#person",
                         "name": "Khaled Ait Hammou",
+                        "alternateName": [
+                            "Ait Hammou Khaled",
+                            "AHKhaled"
+                        ],
                         "url": "https://portfolio.ahktec.com/",
                         "email": "mailto:aithammouk40@gmail.com",
                         "jobTitle": "Senior Frontend Engineer",
-                        "sameAs": ["https://www.linkedin.com/in/aihk"],
-                        "alumniOf": {
-                            "@type": "CollegeOrUniversity",
-                            "name": "Université Ibn Khaldoun, Tiaret"
-                        }
+                        "image": "https://portfolio.ahktec.com/social-card.png",
+                        "knowsAbout": [
+                            "React",
+                            "Next.js",
+                            "TypeScript",
+                            "SvelteKit",
+                            "Frontend Architecture",
+                            "API Architecture"
+                        ],
+                        "sameAs": ["https://www.linkedin.com/in/aihk"]
                     },
                     {
                         "@type": "WebSite",
                         "@id": "https://portfolio.ahktec.com/#website",
                         "url": "https://portfolio.ahktec.com/",
-                        "name": "Khaled Ait Hammou — Portfolio",
+                        "name": "Khaled Ait Hammou",
                         "alternateName": "Khaled Ait Hammou Portfolio",
                         "description": "Portfolio of Khaled Ait Hammou, a Senior Frontend Engineer.",
                         "inLanguage": "en",
                         "author": {
+                            "@id": "https://portfolio.ahktec.com/#person"
+                        }
+                    },
+                    {
+                        "@type": "ProfilePage",
+                        "@id": "https://portfolio.ahktec.com/#webpage",
+                        "url": "https://portfolio.ahktec.com/",
+                        "name": "Khaled Ait Hammou — Senior Frontend Engineer",
+                        "inLanguage": "en",
+                        "dateModified": "2026-11-28T00:00:00+01:00",
+                        "isPartOf": {
+                            "@id": "https://portfolio.ahktec.com/#website"
+                        },
+                        "mainEntity": {
                             "@id": "https://portfolio.ahktec.com/#person"
                         }
                     }
@@ -107,7 +130,25 @@
         <a class="skip-link" href="#main-content">Skip to content</a>
 
         <div class="content" id="content">
-            <div id="site-header"></div>
+            <div id="site-header">
+                <div class="top"></div>
+                <div class="container">
+                    <div class="gifContainer">
+                        <h3 class="title">Portfolio</h3>
+                        <img class="gif" src="snow.gif" alt="Animated snow over a quiet night landscape" />
+                    </div>
+                    <div class="header">
+                        <nav class="links" aria-label="Primary navigation">
+                            <a href="/" aria-label="Home"><img class="nav" src="home.png" alt="" /><span>Home</span></a>
+                            <a href="projects.html" aria-label="Projects"><img class="nav" src="projects.gif" alt="" /><span>Projects</span></a>
+                            <!-- Writing link hidden until the first post; uncomment to show it again.
+                            <a href="blogs.html" aria-label="Blog"><img class="nav" src="blogs.gif" alt="" /><span>Writing</span></a>
+                            -->
+                        </nav>
+                    </div>
+                    <hr />
+                </div>
+            </div>
 
             <main id="main-content">
                 <div class="intro hero">
@@ -122,6 +163,33 @@
                         </span>
                     </p>
                 </div>
+
+                <p class="intro">
+                    I am Khaled Ait Hammou, a Senior Frontend Engineer with 5
+                    years of experience delivering institutional platforms,
+                    ticketing systems, and offline-first web apps like
+                    <a
+                        href="https://qist.ahktec.com"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >Qist</a
+                    >
+                    and
+                    <a
+                        href="https://resto.ahktec.com"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >Resto</a
+                    >. My work focuses on React, Next.js, TypeScript,
+                    SvelteKit, API design, and reliable production delivery. You
+                    can also find me on
+                    <a
+                        href="https://www.linkedin.com/in/aihk"
+                        target="_blank"
+                        rel="me noopener noreferrer"
+                        >LinkedIn</a
+                    >.
+                </p>
 
                 <p class="intro">
                     Many web users nowadays look back on the days of Web 1.0 and
@@ -147,19 +215,18 @@
                 </div>
             </main>
 
-            <div id="site-footer"></div>
+            <div id="site-footer">
+                <hr />
+                <footer>
+                    <h5>
+                        &copy; <time datetime="2026">2026</time>
+                        <span> AHKhaled. </span><br />
+                        Created by <a href="about.html">Khaled</a>
+                    </h5>
+                </footer>
+            </div>
         </div>
 
-        <script>
-            document.addEventListener("DOMContentLoaded", async () => {
-                const [header, footer] = await Promise.all([
-                    fetch("header.html").then((response) => response.text()),
-                    fetch("footer.html").then((response) => response.text()),
-                ])
-                document.getElementById("site-header").innerHTML = header
-                document.getElementById("site-footer").innerHTML = footer
-            })
-        </script>
         <script src="scripts/stickerGenerator.js"></script>
     </body>
 </html>
