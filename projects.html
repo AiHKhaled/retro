@@ -6,7 +6,7 @@
         <title>Selected Projects — Khaled Ait Hammou</title>
         <meta
             name="description"
-            content="Selected frontend and full-stack work by Khaled Ait Hammou: government platforms, ticketing, mobile marketplaces, food ordering, and e-commerce systems."
+            content="Selected frontend and full-stack work by Khaled Ait Hammou: government platforms, ticketing, finance, restaurant ordering, mobile marketplaces, and e-commerce systems."
         />
         <meta name="author" content="Khaled Ait Hammou" />
         <meta
@@ -37,7 +37,7 @@
         />
         <meta
             property="og:description"
-            content="Six production-minded platforms spanning government workflows, ticketing, mobile marketplaces, food ordering, and e-commerce."
+            content="Eight production-minded platforms spanning government workflows, ticketing, finance, restaurant ordering, marketplaces, and e-commerce."
         />
         <meta
             property="og:url"
@@ -76,7 +76,7 @@
                 "url": "https://portfolio.ahktec.com/projects.html",
                 "name": "Selected Projects — Khaled Ait Hammou",
                 "description": "Selected production frontend and full-stack work by Khaled Ait Hammou.",
-                "dateModified": "2026-08-22",
+                "dateModified": "2026-09-05T00:00:00+01:00",
                 "inLanguage": "en",
                 "author": {
                     "@type": "Person",
@@ -86,39 +86,51 @@
                 },
                 "mainEntity": {
                     "@type": "ItemList",
-                    "numberOfItems": 6,
+                    "numberOfItems": 8,
                     "itemListElement": [
                         {
                             "@type": "ListItem",
                             "position": 1,
+                            "name": "Qist — local-first finance manager",
+                            "url": "https://qist.ahktec.com"
+                        },
+                        {
+                            "@type": "ListItem",
+                            "position": 2,
+                            "name": "Restaurant ordering PWA",
+                            "url": "https://resto.ahktec.com"
+                        },
+                        {
+                            "@type": "ListItem",
+                            "position": 3,
                             "name": "IATF Contracts Platform",
                             "url": "https://iatf-contracts.dz"
                         },
                         {
                             "@type": "ListItem",
-                            "position": 2,
+                            "position": 4,
                             "name": "AAPI Investor Portal",
                             "url": "https://invest.gov.dz/investor"
                         },
                         {
                             "@type": "ListItem",
-                            "position": 3,
+                            "position": 5,
                             "name": "SwimAccess",
                             "url": "https://swimaccess.digiticket.dz"
                         },
                         {
                             "@type": "ListItem",
-                            "position": 4,
+                            "position": 6,
                             "name": "NutriConnect"
                         },
                         {
                             "@type": "ListItem",
-                            "position": 5,
+                            "position": 7,
                             "name": "OnlySkills"
                         },
                         {
                             "@type": "ListItem",
-                            "position": 6,
+                            "position": 8,
                             "name": "SoukTicket"
                         }
                     ]
@@ -138,6 +150,101 @@
                     <a href="about.html">About Khaled</a>.
                 </p>
                 <ul class="cards">
+                    <li class="card">
+                        <div class="card-body">
+                            <h2 class="card-title">Qist — local-first finance manager</h2>
+                            <p class="card-text">
+                                Offline-first personal and business finance PWA.
+                                Spaces, accounts, transactions and transfers in
+                                IndexedDB, CSV import with review screen,
+                                receipt OCR (Tesseract FR/EN/AR) kept in memory,
+                                atomic JSON backup and restore, installable
+                                service worker. I built the full frontend,
+                                financial engine, PWA pipeline, Vitest and
+                                Playwright suites, and the license billing API.
+                            </p>
+                            <a
+                                href="https://qist.ahktec.com"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                >Live demo</a
+                            >
+                        </div>
+                        <div
+                            class="stack-container"
+                            aria-label="Technologies used"
+                        >
+                            <img
+                                src="stacks/atom.png"
+                                alt=""
+                                class="card-img"
+                                loading="lazy"
+                                decoding="async"
+                            />
+                            <img
+                                src="stacks/typescript.png"
+                                alt=""
+                                class="card-img"
+                                loading="lazy"
+                                decoding="async"
+                            />
+                            <img
+                                src="stacks/Tailwind.png"
+                                alt=""
+                                class="card-img"
+                                loading="lazy"
+                                decoding="async"
+                            />
+                        </div>
+                    </li>
+
+                    <li class="card">
+                        <div class="card-body">
+                            <h2 class="card-title">Restaurant ordering PWA</h2>
+                            <p class="card-text">
+                                Production restaurant platform: SvelteKit PWA
+                                storefront with offline-capable menu, Deno +
+                                SQLite order API with Socket.io live updates,
+                                Docker Compose deploy behind Nginx and
+                                Cloudflare Tunnel. I built the ordering flow,
+                                real-time kitchen updates, image pipeline, and
+                                the production deploy on NixOS.
+                            </p>
+                            <a
+                                href="https://resto.ahktec.com"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                >Live demo</a
+                            >
+                        </div>
+                        <div
+                            class="stack-container"
+                            aria-label="Technologies used"
+                        >
+                            <img
+                                src="stacks/Svelte.png"
+                                alt=""
+                                class="card-img"
+                                loading="lazy"
+                                decoding="async"
+                            />
+                            <img
+                                src="stacks/typescript.png"
+                                alt=""
+                                class="card-img"
+                                loading="lazy"
+                                decoding="async"
+                            />
+                            <img
+                                src="stacks/Tailwind.png"
+                                alt=""
+                                class="card-img"
+                                loading="lazy"
+                                decoding="async"
+                            />
+                        </div>
+                    </li>
+
                     <li class="card">
                         <div class="card-body">
                             <h2 class="card-title">IATF Contracts Platform</h2>
